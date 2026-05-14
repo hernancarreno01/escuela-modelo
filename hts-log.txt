@@ -1,0 +1,30 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 14 May 2026 11:52:40 at https://www.modelodebellavista.com.ar/ +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp
+(winhttrack -qiC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "es, en, *" https://www.modelodebellavista.com.ar/ -O1 "C:\Mis lugares Web\escuela_modelo" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:52:40	Warning: 	HTML file (642 bytes) retransferred due to lack of cache: https://www.modelodebellavista.com.ar/
+11:52:43	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.modelodebellavista.com.ar/ (from primary/primary)
+11:52:43	Warning: 	HTML file (642 bytes) retransferred due to lack of cache: https://www.modelodebellavista.com.ar/
+11:53:15	Error: 	"Bad Request" (400) at link https://www.modelodebellavista.com.ar/C,location.href (from https://www.modelodebellavista.com.ar/)
+11:53:15	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/t (from https://www.modelodebellavista.com.ar/)
+11:53:15	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/o (from https://www.modelodebellavista.com.ar/)
+11:53:15	Warning: 	Retry after error 500 (Internal Server Error) at link https://connect.facebook.net/es_LA/sdk/xfbml.customerchat.js (from https://www.modelodebellavista.com.ar/)
+11:53:49	Error: 	"Bad Request" (400) at link https://www.modelodebellavista.com.ar/window.location.href (from https://www.modelodebellavista.com.ar/)
+11:53:49	Warning: 	Moved Permanently for https://www.modelodebellavista.com.ar/api/
+11:53:49	Warning: 	File has moved from https://www.modelodebellavista.com.ar/api/ to https://www.modelodebellavista.com.ar/api
+11:53:51	Warning: 	Moved Permanently for https://www.modelodebellavista.com.ar/envelope/
+11:53:51	Warning: 	File has moved from https://www.modelodebellavista.com.ar/envelope/ to https://www.modelodebellavista.com.ar/envelope
+11:53:53	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/feed.xml (from https://www.modelodebellavista.com.ar/)
+11:53:53	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/e (from https://www.modelodebellavista.com.ar/)
+11:53:53	Warning: 	Retry after error 500 () at link https://connect.facebook.net/es_LA/sdk/xfbml.customerchat.js (from https://www.modelodebellavista.com.ar/)
+11:53:59	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/media/emptystate.85a4add5.svg (from https://www.modelodebellavista.com.ar/copia-de-niveles)
+11:54:00	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/api (from https://www.modelodebellavista.com.ar/api/)
+11:54:00	Error: 	"Not Found" (404) at link https://www.modelodebellavista.com.ar/envelope (from https://www.modelodebellavista.com.ar/envelope/)
+11:54:00	Error: 	"" (500) after 2 retries at link https://connect.facebook.net/es_LA/sdk/xfbml.customerchat.js (from https://www.modelodebellavista.com.ar/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 20 seconds : 132 links scanned, 116 files written (17951564 bytes overall), 117 files updated [12443189 bytes received at 155539 bytes/sec], 16621298 bytes transferred using HTTP compression in 35 files, ratio 25%, 2.8 requests per connection
+(10 errors, 9 warnings, 0 messages)
